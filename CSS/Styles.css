@@ -1,0 +1,140 @@
+/* /estilo pa dispositivos pequeños/ */
+body{
+    background-color: lightblue;
+    color: darkblue;
+    font-family: sans-serif;
+    padding-top: 20px;
+}
+
+/* /estilo pa dispositivos modo horizontal, tablets, 768px/ */
+@media (min-width: 576px) {
+    body{
+        background-color: lightgreen;
+    }
+}   
+/* /estilo pa dispositivos modo horizontal, tablets, 768px/ */
+@media (min-width: 768px) {
+    body{
+        background-color: lightcoral;
+    }
+}
+/* /estilo pa dispositivos grandes/ */
+@media (min-width: 992px) {
+    body{
+        background-color: lightcoral;
+    }
+}
+/* /estilo pa dispositivos extra grandes, televisores grandes/ */
+@media (min-width: 1200px) {
+    body{
+        background-color: #9deded;
+    }
+}
+
+/* Estilos para las columnas de la rejilla */
+.row > div[class^="col"]{
+    border: 1px solid #aaa;
+    padding: 10px;
+    background-color: rgb(193, 127, 255);
+    text-align: center;
+    margin-bottom: 15px;
+}
+/* Ëstilo para columnas Nivel A */
+.container .row > div[class^="col-"]{
+    background-color: rgb(164, 90, 243);
+    border: 1px solid #000000;
+    padding: 15px;
+    margin-bottom: 5px;
+    text-align: center;
+}
+/* Ëstilo para columnas Nivel B */
+.container .row .row > div[class^="col-"]{
+    background-color: rgb(125, 128, 237);
+    border: 1px solid #045a15;
+    padding: 10px;
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+/* Estilos predetermonados para dispositivos muy pequeños (celulares) */
+html{
+    font-size: 16px;
+}
+h1{
+    font-size: 2.5rem;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+p{
+    text-align: justify;
+}
+
+/* configuracion para tablets (768px) */
+@media (min-width: 768px){
+    html{
+        font-size: 18px;
+    }
+    h1{
+        font-size: 3rem;
+    }
+}
+
+/* configuracion para computadoras de escritorio (992px) */
+@media (min-width: 768px){
+    html{
+        font-size: 18px;
+    }
+    h1{
+        font-size: 3rem;
+    }
+}
+ /* Estilos de la tarjeta de clase card */
+ .card{
+    font-size: 18px;  /* tamaño de fuente */
+    background-color: antiquewhite; /* color de fondo */
+    border: 1px solid #aaa; /* borde */
+    border-radius: 5px; /* borde redondeado */
+    padding: 1.5em; /* espaciado interno 1.5*18px = 27px relleno */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* sombra suave */
+    max-width: 400px; /*ancho maximo*/
+    margin: 20px auto; /*centrado vertical y horizontal*/
+ }
+
+ .card h3{
+    font-size: 1.2em; /* 1.2*18px = 21.6px*/
+    margin-bottom: 0.5em;/*0.5 * 18px = 9px*/
+
+ }
+
+ .card p{
+   font-size: 1em; /* 1*18px = 18px*/
+   line-height: 1.5; /* altura de linea para mejor legibilidad*/
+ }
+
+/* Estilos para hacer  que la tabla sea responsiva y tenga scroll horizontal */
+ .table-responsive{
+    overflow-x: auto; /* permite el scoll horizontal */
+    -webkit-overflow-scrolling: touch; /* mejora el scrolliing en disp. IOS */
+ }
+
+ .table{
+    width: 100%;  /* ancho completo */
+    border-collapse: collapse;
+    margin-bottom: 1rem;
+    color: #2b18a8;
+ }
+
+ .table td, .table th{
+    border-top: 1px solid darkgrey;
+    padding: 0.75rem;
+    vertical-align: top;
+ }
+
+
+ /* Estilo para evitar que el usuario redimensione el area de texto */
+textarea{
+    resize: none;
+    
+}

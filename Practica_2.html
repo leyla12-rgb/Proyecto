@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a href="#" class="navbar-brand">Mi marca</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle = "collapse" data-bs-terget="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div>
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Servicios</a>
+                    </li>
+
+                       <li class="nav-item">
+                        <a class="nav-link" href="#">Productos</a>
+                    </li>
+
+                       <li class="nav-item">
+                        <a class="nav-link" href="#">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    </nav>
+    <div class="container mt-5">
+        <section class="mb-5">
+            <h2>Botones de Bootstrap</h2>
+            <p>
+                <Button type="button" class="btn btn-primary">Boton Normal</Button>
+                <Button type="button" class="btn btn-success btn-lg">Boton Grande</Button>
+                <Button type="button" class="btn btn-info btn-sm">Boton extra peque</Button>
+            </p>
+
+            <div class="d-grid gap-2">
+                <button type="button" class="btn btn-danger btn-lg">Boton de bloqueo</button>
+            </div>
+        </section>
+    </div>
+    <script src="https://cdm.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <min class="container">
+        <section>
+            <h2>Mostrar/Ocultar ejemplos</h2>
+            <div class="alert alert-primary">
+                <div class="d-none d-md-block">
+                    ESTE MENSAJE ES SOLO VISIBLE EN PANTALLAS DE ESCRITORIO (MAYOR A 768PX)
+                </div>
+                 <div class="d-block d-md-none">
+                    ESTE MENSAJE ES SOLO VISIBLE EN PANTALLAS DE PEQUEÑAS (MENOR 768PX)
+                </div>
+            </div>
+        </section>
+    </min>
+</body>
+<body>
+    <div class="container">
+        <section>
+            <h2>Listas Responsivas para navegacion</h2>
+            <ul class="nav justify-content-center">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#"> Inicio </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#"> Servicios</a>
+                </li>
+                 <li class="nav-item">
+                    <a class="nav-link" href="#"> Productos </a>
+                </li>
+                 <li class="nav-item">
+                    <a class="nav-link" href="#"> Contacto</a>
+                </li>
+            </ul>
+        </section>
+        <section>
+            <h2>Imagenes Responsivas</h2>
+            <img src="https://i.pinimg.com/originals/aa/b4/c2/aab4c2547fb01fcaa261b049a1b0045e.jpg" class="img-fluid" alt="Imagen Responsiva">
+        </section>
+        <section>
+            <h2>TABLAS RESPONSIVAS</h2>
+            <div class="table-responsive">
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                        <th>Nombre</th>
+                        <th>Apellidos</th>
+                        <th>email</th>
+                        <th>Tel. Cel.</th>
+                        <th>Direccion</th>
+                        <th>Ciudad</th>
+                        <th>Pais</th>
+                        </tr>
+                    </thead>
+                    <body>
+                        <tr>
+                            <td>Juan</td>
+                            <td>Perez</td>
+                            <td>juan.perez@ejemplo.com</td>
+                            <td>+52 55 5555 1234</td>
+                            <td>Calle rumbo a tu casa #130</td>
+                            <td>Cuidad de dulce</td>
+                            <td>QUETEIMPORTA</td>
+                        </tr>
+                        <tr>
+                            <td>Alicia</td>
+                            <td>velazquez</td>
+                            <td>aliciaaa@ejemplo.com</td>
+                            <td>+52 55 5555 4321</td>
+                            <td>Tengo flojera #1000</td>
+                            <td>Narnia</td>
+                            <td>NO DISPONIBLE EN MAPS</td>
+                        </tr>
+                    </body>
+                </table>
+
+            </div>
+        </section>
+        <section>
+            <h2>
+                Empleo de em para ejercicios RELATIVOS
+            </h2>
+            <div class="card">
+                <h3>Titulo de tarjeta</h3>
+                <p>Este parrafo tiene un margen inerior relativo al tamaño de la fuente de la tarjeta.
+                    Los margenes y rellenos usando em se ajustan automaticamente si el tamaño de la tarjeta cambia.
+                </p>
+            </div>
+        </section>
+        <h1>"mi página responsiva"</h1>
+    </div>
+    <div class="container">
+        <section>
+            <h2>Tipografia responsiva</h2>
+            <h1>Titulo</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam, numquam.</p>
+        </section>
+    </div>
+    <div class="container">
+        <h1 class="display-3">
+            "contenido centrado"
+            <p class="text-muted">
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facilis fugit aliquam architecto quo incidunt, magni illo cum, ea est iusto, nobis vitae perspiciatis esse nostrum debitis illum quisquam. Dolorum praesentium placeat iste, nesciunt, magnam labore perspiciatis ullam explicabo quis nostrum sapiente nisi eius veniam ex temporibus eaque suscipit reprehenderit quaerat?
+            </p>
+        </h1>
+    </div>
+    <div class="container-fluid">
+        <h1>
+            "contenido ancho completo"
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Qui officiis consectetur adipisci perferendis rerum at deserunt iusto inventore facere enim esse repellat asperiores quos, laboriosam nulla itaque? Impedit, veniam eveniet?
+        </h1>
+    </div>
+    <section>
+        <h2>Rejilla Adaptable</h2>
+    <div class="row">
+        <div class="col-xs-1 col-sm-6 col-md-4"> col son para definir las columnas de cada dispositivo
+            <h3> col-xs-1 Primera columna</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                Natus tempora consequatur corrupti, quas mollitia minima.</p>
+            </div>
+             <div class="col-xs-1 col-sm-6 col-md-4">
+            <h3> Segunda columna </h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                Natus tempora consequatur corrupti, quas mollitia minima.</p>
+            </div>
+                <div class="col-xs-1 col-sm-6 col-md-4">
+            <h3> Tercera columna </h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                Natus tempora consequatur corrupti, quas mollitia minima.</p>
+            </div>
+            </section> 
+            <section>
+                <h2>Formularios Responsivos</h2>
+                <form >
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="Nombre" class="form-label">Nombre</label>
+                            <input type="text" class="form-control" id="Nombre" placeholder="Ingrese su nombre">
+                        </div>
+
+                         <div class="col-md-6 mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" placeholder="Ingrese su correo">
+                        </div>
+
+                         <div class="col-md-6 mb-3">
+                            <label for="mensaje" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="mensaje" rows="4"></textarea>
+                        </div>
+
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary"> Enviar </button>
+                        </div>
+
+
+
+                    </div>
+                </form>
+            </section>  
+            <section>
+                <h2>Columnas Anidadas</h2>
+                <div class="row">
+                     <div class="col-md-8">
+                        <h4>Nivel A-- Caja Grande (col-md-8)</h4>
+                        <div class="row">
+                            <div class="col-md-4"> Nivel B -- Caja 1.1</div>
+                            <div class="col-md-4">Nivel B -- Caja 1.2</div>
+                            <div class="col-md-4">Nivel B -- Caja 1.3</div>
+                        </div>
+                     </div>
+                     <div class="col-md-4">  
+                        <h4>Nivel B -- Caja Pequeña(col-md-4)</h4>
+                        <div class="row">
+                             <div class="col-md-6"> Nivel B -- Caja 2.1</div>
+                            <div class="col-md-6">Nivel B -- Caja 2.2</div>
+                        </div>
+                     </div>
+                </div>
+            </section>     
+    </div>
+ 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3" crossorigin="anonymous"></script>
+</body>
+</html>
